@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #0b1c2d;
+  --color-ink-2: #102338;
+  --color-ink-3: #17324c;
+  --color-ink-4: #1e4060;
+  --color-gold: #e8b84a;
+  --color-gold-2: #f3d27a;
+  --color-paper: #f4efe4;
+  --color-paper-2: #ebe4d4;
+  --color-line: #d7cfc0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #0b1c2d;
+  color: #e8eef4;
+  font-family: var(--font-sans);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+.sheet-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 39, 68, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 39, 68, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.print-report {
+  color: #111;
+  background: #fff;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+}
